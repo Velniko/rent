@@ -2,7 +2,7 @@
   "name": "rent",
   "type": "module",
   "dependencies": {
-    "hono": "^4.13.14",
+    "hono": "^4.13.26",
     "nanoid": "^5.1.16",
     "sanitize-html": "^2.18.1"
   },
